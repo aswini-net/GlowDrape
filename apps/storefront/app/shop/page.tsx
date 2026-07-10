@@ -1682,5 +1682,6 @@ export default function CategoriesPage() {
         </div>
       </footer>
     </div>
+    
   );
 }
